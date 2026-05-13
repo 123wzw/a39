@@ -1,0 +1,15 @@
+{
+  "name": "serial-debugger",
+  "version": "1.0.0",
+  "description": "跨平台串口调试助手",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": ["serial", "debugger", "electron"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}
